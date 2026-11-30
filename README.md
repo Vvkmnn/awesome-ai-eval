@@ -266,6 +266,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [HELM](https://github.com/stanford-crfm/helm) - Stanford framework for evaluating foundation models across scenarios and metrics.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AI Security Institute framework for scripted evals with tool calls and model-graded scoring.
 - [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) - Community-maintained collection of evaluations implemented in Inspect AI.
+- [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) - MIT CLI that grades agent conversations with a judge you choose, reporting NOT TESTED instead of guessing, with fix guidance.
 - [lighteval](https://github.com/huggingface/lighteval) - Hugging Face toolkit for evaluating LLMs across many backends and tasks.
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - Harness for running language models on hundreds of academic benchmarks.
 - [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) - Multimodal evaluation toolkit covering text, image, video, and audio tasks.
