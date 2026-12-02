@@ -221,6 +221,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Awesome-RAG-Evaluation](https://github.com/YHPeter/Awesome-RAG-Evaluation) - RAG evaluation metrics, datasets, and leaderboards.
 - [LLM Evaluation Survey](https://github.com/MLGroupJLU/LLM-eval-survey) - Papers organized by the survey "A Survey on Evaluation of Large Language Models".
 - [LLM-Agent-Benchmark-List](https://github.com/zhangxjohn/LLM-Agent-Benchmark-List) - Benchmarks for evaluating LLMs and LLM-based agents.
+- [Models and benchmarks: who made the human data](https://expertdataforai.com/models-and-benchmarks/) - Index of model and benchmark releases, with what their documents state about who wrote, rated, or checked the data.
 
 ### Papers
 
