@@ -127,6 +127,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [MATH](https://github.com/hendrycks/math) - Competition mathematics problems with step-by-step solutions.
 - [MBPP](https://github.com/google-research/google-research/tree/master/mbpp) - Entry-level Python programming problems with tests.
 - [MedHELM](https://crfm.stanford.edu/helm/medhelm/latest/) - Clinician-validated medical tasks scored with an LLM jury.
+- [PIP Chatbot Evaluation Kit](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit) - Fictional website chatbot test fixtures and a local manual scorecard for tracking evaluation coverage.
+
 
 ## Leaderboards
 
