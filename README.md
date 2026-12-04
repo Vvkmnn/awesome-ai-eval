@@ -160,7 +160,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Confident AI](https://www.confident-ai.com/) - DeepEval-backed platform for scheduled eval suites and production monitoring.
 - [Datadog LLM Observability](https://www.datadoghq.com/product/llm-observability/) - LLM traces, quality metrics, and safety signals inside Datadog.
 - [Deepchecks LLM Evaluation](https://www.deepchecks.com/solutions/llm-evaluation/) - Managed eval suites with dataset versioning and alerting.
-- [Firedrill](https://docs.firedrill.run/) - Simulates AI agents with optional synthetic tools, semantic scoring, exact checks, and retained evidence in customer-owned runners.
+- [Firedrill](https://firedrill.run/) - Simulation platform for AI agents that runs your agent against simulated apps, data and people, and reports what it did and what went wrong.
 - [Future AGI](https://futureagi.com/) - Evaluation, simulation, and optimization platform for multimodal AI systems.
 - [Galileo](https://www.galileo.ai/) - Observability and evaluation platform with built-in metrics and guardrails.
 - [HoneyHive](https://www.honeyhive.ai/) - Agent observability and evaluation platform with prompt versioning.
