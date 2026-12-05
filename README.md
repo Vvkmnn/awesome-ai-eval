@@ -117,6 +117,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Specialized
 
+- [Build Drift Bench](https://huggingface.co/datasets/Ai4Testers/build-drift-bench) - Paired chatbot answers from two builds, labeled for changes that matter to the customer.
 - [FinanceBench](https://www.patronus.ai/announcements/patronus-ai-launches-financebench-the-industrys-first-benchmark-for-llm-performance-on-financial-questions) - Questions over public company filings.
 - [FinEval](https://github.com/SUFE-AIFLM-Lab/FinEval) - Chinese financial knowledge and reasoning across regulation, accounting, and markets.
 - [FrontierMath](https://epoch.ai/frontiermath) - Epoch AI benchmark of original, exceptionally hard mathematics problems.
