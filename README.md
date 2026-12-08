@@ -270,7 +270,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - Harness for running language models on hundreds of academic benchmarks.
 - [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) - Multimodal evaluation toolkit covering text, image, video, and audio tasks.
 - [MLflow](https://github.com/mlflow/mlflow) - Evaluation API that logs judge scores alongside experiment tracking runs.
-- [mozg-eval](https://github.com/DoctorMozg/mozg-eval-pipelines) - Eval runner for coding-agent plugins and skills; one YAML case runs on Claude Code, Codex CLI, OpenCode, and Pi.
+- [mozg-eval](https://github.com/DoctorMozg/mozg-eval-pipelines) - Eval runner for coding-agent skills and harnesses, with task grading and A/B comparisons across Claude Code, Codex, OpenCode and Pi.
 - [Narrative Scorer](https://github.com/cittaverse/narrative-scorer) - Scoring library for Chinese autobiographical narratives in reminiscence therapy.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry of evals for LLMs and LLM systems.
 - [OpenAI simple-evals](https://github.com/openai/simple-evals) - Reference implementations of standard benchmarks such as MMLU, GPQA, and HumanEval.
