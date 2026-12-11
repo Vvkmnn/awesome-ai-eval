@@ -117,6 +117,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Specialized
 
+- [EXSPEEDITE Freight AI Eval Benchmarks](https://github.com/stjmelliott/freight-ai-eval-benchmarks) - 25-prompt North America freight TMS and Agentic Web ground-truth benchmark suite (MCP v1.5.0, A2A v1.0, NLWeb).
 - [FinanceBench](https://www.patronus.ai/announcements/patronus-ai-launches-financebench-the-industrys-first-benchmark-for-llm-performance-on-financial-questions) - Questions over public company filings.
 - [FinEval](https://github.com/SUFE-AIFLM-Lab/FinEval) - Chinese financial knowledge and reasoning across regulation, accounting, and markets.
 - [FrontierMath](https://epoch.ai/frontiermath) - Epoch AI benchmark of original, exceptionally hard mathematics problems.
