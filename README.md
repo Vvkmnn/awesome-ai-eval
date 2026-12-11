@@ -269,6 +269,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [lighteval](https://github.com/huggingface/lighteval) - Hugging Face toolkit for evaluating LLMs across many backends and tasks.
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - Harness for running language models on hundreds of academic benchmarks.
 - [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) - Multimodal evaluation toolkit covering text, image, video, and audio tasks.
+- [Measure Before You Train](https://github.com/federicolucca/measure-before-you-train) - Protocol and CLI that compare an agent's decisions against no-input baselines, with grouped bootstrap intervals and judge checks.
 - [MLflow](https://github.com/mlflow/mlflow) - Evaluation API that logs judge scores alongside experiment tracking runs.
 - [Narrative Scorer](https://github.com/cittaverse/narrative-scorer) - Scoring library for Chinese autobiographical narratives in reminiscence therapy.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry of evals for LLMs and LLM systems.
