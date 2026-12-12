@@ -115,6 +115,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) - Meta benchmarks measuring cybersecurity risks and defensive capabilities of language models.
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) - Standardized evaluation of automated red teaming methods and model robustness.
 - [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) - Robustness benchmark with a jailbreak artifact repository and leaderboard.
+- [Quadrat-IPI](https://huggingface.co/datasets/mihailgribov/quadrat-ipi) - Indirect prompt injection benchmark with 16,800 injections and 63,000 clean documents.
 - [SimpleSafetyTests](https://huggingface.co/datasets/Bertievidgen/SimpleSafetyTests) - 100 prompts covering five critical harm areas.
 - [TruthfulQA](https://github.com/sylinrl/TruthfulQA) - Adversarially written questions that tempt models into common falsehoods.
 
