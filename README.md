@@ -39,6 +39,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [AgentBench](https://github.com/THUDM/AgentBench) - LLMs acting as agents across operating system, database, web, and game environments.
 - [AppWorld](https://github.com/StonyBrookNLP/appworld) - Controllable world of apps and simulated people for benchmarking function calling and interactive coding agents.
 - [AstaBench](https://allenai.org/blog/astabench) - Scientific research tasks covering literature review, replication, and data analysis.
+- [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) - Agents repair faulty image, text, and tabular models by editing weights without gradients, scored on hidden tests.
 - [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) - Measures how accurately models call functions and tools.
 - [BrowseComp](https://openai.com/index/browsecomp/) - Questions that require persistent web browsing to answer.
 - [BrowserGym](https://github.com/ServiceNow/BrowserGym) - Gym environment for web agents with access to WebArena, WorkArena, and other benchmarks.
