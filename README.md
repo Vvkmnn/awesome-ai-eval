@@ -63,6 +63,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [TIB-AK79](https://github.com/andruwka79-cloud/tib-ak79) - Scores what agent actions changed in a mock environment and checks the agent's claims against the result.
 - [Tripwire](https://github.com/Jott2121/tripwire) - Pre-registered tests of whether tool-using agents notice wrong engineering data and act on it, scored without an LLM judge.
 - [WebArena](https://github.com/web-arena-x/webarena) - Self-hosted websites for evaluating autonomous web agents.
+- [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) - Evaluates agents rebuilding full-stack websites from browser exploration.
 
 ### General
 
