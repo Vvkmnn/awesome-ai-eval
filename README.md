@@ -302,6 +302,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [LlamaIndex Evaluation](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) - Modules for scoring retrievers and comparing query engines.
 - [MTEB](https://github.com/embeddings-benchmark/mteb) - Embedding benchmark measuring retrieval, reranking, and similarity quality.
 - [Open RAG Eval](https://github.com/vectara/open-rag-eval) - Vectara harness with UMBRELA and AutoNuggetizer metrics that need no golden answers.
+- [rag-eval-lab](https://github.com/egnaro9/rag-eval-lab) - RAG reference pipeline with closed-form faithfulness evals that fail CI when a planted hallucination stops being flagged.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Metrics for answer quality, context relevance, and faithfulness in RAG pipelines.
 - [RagCiteCheck](https://github.com/ppon1086/ragcitecheck) - Measures document-level and span-level evidence stability in RAG pipelines across runs.
 - [RAGTruth](https://github.com/ParticleMedia/RAGTruth) - Human-annotated hallucination corpus for RAG answers.
