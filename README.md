@@ -286,6 +286,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ### Retrieval
 
 - [BEIR](https://github.com/beir-cellar/beir) - Benchmark suite covering dense, sparse, and hybrid retrieval tasks.
+- [CoFaithfulQA](https://huggingface.co/datasets/chengpingan/CoFaithfulQA) - Benchmark evaluating whether LLMs follow retrieved evidence when it conflicts with parametric knowledge.
 - [LlamaIndex Evaluation](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) - Modules for scoring retrievers and comparing query engines.
 - [MTEB](https://github.com/embeddings-benchmark/mteb) - Embedding benchmark measuring retrieval, reranking, and similarity quality.
 - [Open RAG Eval](https://github.com/vectara/open-rag-eval) - Vectara harness with UMBRELA and AutoNuggetizer metrics that need no golden answers.
