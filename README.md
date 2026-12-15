@@ -164,6 +164,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Managed
 
+- [Agnost AI](https://agnost.ai/) - Turns production agent conversations into eval datasets, judges them with plain-English patterns, and runs evals in CI.
 - [Athina AI](https://www.athina.ai/) - Evaluation and monitoring platform with preset evals and VPC deployment.
 - [Braintrust](https://www.braintrust.dev/) - Evaluation and observability platform with experiments, datasets, and CI regression tests.
 - [ChatIntel](https://chatintel.ai/) - No-code toolkit for evaluating and measuring the consistency of AI output.
