@@ -124,6 +124,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Specialized
 
+- [AI-Native GxP Benchmark](https://github.com/opvia/ai-native-gxp-benchmark) - Synthetic GxP benchmark and scoring harness testing agent traceability, Part 11 sign-off gates, and Annex 22 logging.
 - [ESGenius](https://github.com/ANGEL-NTU/ESGenius) - ESG and sustainability knowledge benchmark of multiple-choice questions, evaluated zero-shot and with retrieval.
 - [FinanceBench](https://www.patronus.ai/announcements/patronus-ai-launches-financebench-the-industrys-first-benchmark-for-llm-performance-on-financial-questions) - Questions over public company filings.
 - [FinEval](https://github.com/SUFE-AIFLM-Lab/FinEval) - Chinese financial knowledge and reasoning across regulation, accounting, and markets.
