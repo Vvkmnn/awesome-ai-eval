@@ -272,6 +272,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Bloom](https://github.com/safety-research/bloom) - Agentic framework that generates behavioral evaluations of frontier models from a described behavior.
 - [ChainForge](https://github.com/ianarawjo/ChainForge) - Visual environment for comparing prompts and models and scoring responses.
 - [ColossalEval](https://github.com/hpcaitech/ColossalAI/tree/main/applications/ColossalEval) - Pipeline combining classic metrics with GPT-assisted scoring across public datasets.
+- [conformal-gate](https://github.com/aniketatgithub/conformal-gate) - Emit/abstain gate for LLM answers and judge verdicts, calibrated by split conformal prediction at a chosen alpha; reports coverage and selective vs marginal error, with a distribution-shift warning. Stdlib-only Python CLI with CI exit codes.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit-test style metrics for hallucination, relevance, toxicity, and bias.
 - [digline](https://github.com/digline/digline) - Regression testing for LLM apps against a versioned baseline of approved scores.
 - [evalmut](https://github.com/egnaro9/evalmut) - Mutation testing for eval suites that injects documented real-world defects into outputs and reports grader holes.
