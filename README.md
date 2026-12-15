@@ -272,6 +272,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Bloom](https://github.com/safety-research/bloom) - Agentic framework that generates behavioral evaluations of frontier models from a described behavior.
 - [ChainForge](https://github.com/ianarawjo/ChainForge) - Visual environment for comparing prompts and models and scoring responses.
 - [ColossalEval](https://github.com/hpcaitech/ColossalAI/tree/main/applications/ColossalEval) - Pipeline combining classic metrics with GPT-assisted scoring across public datasets.
+- [create-evals](https://github.com/AgnostAI/create-evals) - Coding-agent skill that runs an agent against simulated users, reviews each run, and turns confirmed failures into TypeScript tests.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit-test style metrics for hallucination, relevance, toxicity, and bias.
 - [digline](https://github.com/digline/digline) - Regression testing for LLM apps against a versioned baseline of approved scores.
 - [evalmut](https://github.com/egnaro9/evalmut) - Mutation testing for eval suites that injects documented real-world defects into outputs and reports grader holes.
