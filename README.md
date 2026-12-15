@@ -303,6 +303,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Prompt Flow](https://github.com/microsoft/promptflow) - Flow builder with built-in evaluation flows and CI integration.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI for testing and red teaming prompts, RAG flows, and agents with regression detection.
 - [semantix-ai](https://github.com/labrat-akhona/semantix-ai) - NLI judges, datasets, and audit trails for checking LLM outputs against regulatory clauses.
+- [ShardEval](https://github.com/aniketatgithub/shardeval) - Shards your eval tasks into multi-turn conversations and measures the FULL vs SHARDED accuracy drop, with a CI gate.
 - [skill-optimizer](https://github.com/fastxyz/skill-optimizer) - Docker workbench and agent skill for running deterministic evals against agent skills.
 - [skilldx](https://github.com/AndreySukhanov/skilldx) - Eval harness for agent skills that measures SKILL.md triggering, routing collisions and instruction following with repeated trials and confidence intervals.
 - [TruLens](https://github.com/truera/trulens) - Feedback functions for evaluating and tracing chains and agents.
