@@ -250,6 +250,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ### Adversarial
 
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo) - Environment for testing prompt-injection attacks and defenses on tool-using agents.
+- [AgentLeak](https://github.com/yagobski/agentleak) - Local, deterministic tests of privacy leakage in agent traces across tool calls, shared memory, inter-agent messages, logs, and outputs.
 - [DeepTeam](https://github.com/confident-ai/deepteam) - Red teaming framework for bias, data leakage, and prompt-injection vulnerabilities.
 - [Garak](https://github.com/NVIDIA/garak) - NVIDIA vulnerability scanner that probes LLMs for prompt injection, leakage, and jailbreaks.
 - [Petri](https://github.com/meridianlabs-ai/inspect_petri) - Auditing agent that explores model behavior through simulated multi-turn scenarios.
