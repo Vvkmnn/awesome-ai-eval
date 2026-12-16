@@ -193,6 +193,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry instrumentation for LLM apps with quality metrics and guardrail hooks.
 - [Opik](https://github.com/comet-ml/opik) - Evaluation and observability platform with datasets, scoring jobs, and trace inspection.
 - [Rhesis](https://github.com/rhesis-ai/rhesis) - Collaborative testing platform with test generation and multi-turn conversation simulation.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Agent platform that traces runs, judges production traces with LLM detectors, and evaluates changes against datasets.
 - [Zeno](https://zenoml.com/) - Evaluation UI for slicing failures and comparing models and prompts.
 
 ## Resources
