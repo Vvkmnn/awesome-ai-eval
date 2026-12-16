@@ -259,6 +259,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ### Frameworks
 
 - [Agent Stack](https://github.com/MukundaKatta/agent-stack) - Libraries for agent reliability, including snapshot tests for tool-call traces, tool-argument validation, and structured output with retry.
+- [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Checks recorded Node.js agent runs for missing tools and ordering errors.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of agent OpenTelemetry traces, A2A AgentCards, and MCP tools, with no LLM judge.
 - [AgentProbe](https://github.com/chhayankjain/AgentProbe) - Fault injection and OpenTelemetry tracing for LangGraph, LangChain, and AutoGen agents, with failure-rate, recovery, and latency metrics.
 - [Agentrial](https://github.com/alepot55/agentrial) - Runs agents repeatedly, computes confidence intervals, and flags regressions in CI.
