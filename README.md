@@ -177,6 +177,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Jetty](https://jetty.io/) - Runs agent workloads in sandboxes and scores each run with checks and LLM judges.
 - [LangSmith](https://smith.langchain.com/) - Tracing, datasets, and batch evals with regression gating.
 - [Lunary](https://lunary.ai/) - Observability and prompt management platform for LLM apps.
+- [NeoMundi](https://neomundi.io/product/) - Measures AI behavior during instrumented runs and reuses measurements in evaluation, human review, and verifiable evidence.
 - [PromptLayer](https://www.promptlayer.com/) - Prompt management with version control and evaluation tracking.
 - [Respan](https://www.respan.ai/) - AI gateway with tracing, monitoring, red teaming, and evaluators that score test sets and production traffic.
 - [TestMu AI Agent Testing](https://www.testmuai.com/agent-testing/) - Tests chat, voice, and phone agents through simulated conversations and real calls, including their tool calls.
