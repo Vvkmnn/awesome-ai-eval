@@ -46,6 +46,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Browser agents on everyday tasks across live websites, with full action and HTTP traces.
 - [ColBench](https://arxiv.org/abs/2503.15478) - Multi-turn collaborative coding and design tasks with a simulated human partner.
 - [Context-Bench](https://www.letta.com/blog/context-bench) - Measures how well agents manage context and memory.
+- [Crossplay](https://github.com/nazeeh111/Crossplay) - CPU benchmark measuring how small language-model teams handle partner replacement and symbol shifts under delayed reward.
 - [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) - PhD-level research tasks for scoring deep research agents on report quality and citations.
 - [DPAI Arena](https://dpaia.dev/) - Benchmark for developer agents across languages and engineering workflows.
 - [EC2-Bench](https://github.com/OpenBMB/EC2-Bench) - Benchmark of edge-cloud collaboration for long-horizon LLM agents measuring task performance, cloud cost, and privacy exposure.
