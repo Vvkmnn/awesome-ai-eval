@@ -192,6 +192,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Latitude](https://github.com/latitude-dev/latitude-llm) - Platform for observing agent traces and tracking recurring failures as issues.
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry instrumentation for LLM apps with quality metrics and guardrail hooks.
 - [Opik](https://github.com/comet-ml/opik) - Evaluation and observability platform with datasets, scoring jobs, and trace inspection.
+- [Repair Loop](https://github.com/nazeeh111/Repair-Loop) - Self-hosted workbench for replaying retrieval and tool failures, checking one-field fixes on fresh requests, and rolling back releases.
 - [Rhesis](https://github.com/rhesis-ai/rhesis) - Collaborative testing platform with test generation and multi-turn conversation simulation.
 - [Zeno](https://zenoml.com/) - Evaluation UI for slicing failures and comparing models and prompts.
 
