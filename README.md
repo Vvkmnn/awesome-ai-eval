@@ -95,6 +95,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ### Long-Context
 
 - [InfiniteBench](https://github.com/OpenBMB/InfiniteBench) - Twelve tasks with average context length beyond 100K tokens.
+- [Instruction Capacity](https://github.com/kutomanovhennadii/instruction-capacity) - Word-replacement rules in meaningless text that vary length, density, and rule count to measure instruction-following degradation.
 - [LongBench v2](https://longbench2.github.io/) - Questions over contexts from 8K to 2M words in six task categories.
 - [LongGenBench](https://arxiv.org/abs/2409.02076) - Long-form generation benchmark for long-context models.
 - [LV-Eval](https://github.com/infinigence/LVEval) - Five length tiers up to 256K words with distraction controls.
