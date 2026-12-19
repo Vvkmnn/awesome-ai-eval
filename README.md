@@ -283,6 +283,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Flywheel Verify](https://github.com/HarperZ9/flywheel) - Model-neutral AI evaluation gateway and verification harness producing deterministic offline-verifiable SHA-256 receipts.
 - [Harbor](https://github.com/harbor-framework/harbor) - Framework for evaluating and optimizing agents and models in containers; the official Terminal-Bench 2.0 harness.
 - [HELM](https://github.com/stanford-crfm/helm) - Stanford framework for evaluating foundation models across scenarios and metrics.
+- [hotato](https://github.com/attenlabs/hotato) - Offline CLI that finds missed interruptions in voice agent call recordings and pins them as CI tests.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AI Security Institute framework for scripted evals with tool calls and model-graded scoring.
 - [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) - Community-maintained collection of evaluations implemented in Inspect AI.
 - [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) - MIT CLI that grades agent conversations with a judge you choose, reporting NOT TESTED instead of guessing, with fix guidance.
