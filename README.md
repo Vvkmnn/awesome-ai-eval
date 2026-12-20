@@ -49,6 +49,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) - PhD-level research tasks for scoring deep research agents on report quality and citations.
 - [DPAI Arena](https://dpaia.dev/) - Benchmark for developer agents across languages and engineering workflows.
 - [EC2-Bench](https://github.com/OpenBMB/EC2-Bench) - Benchmark of edge-cloud collaboration for long-horizon LLM agents measuring task performance, cloud cost, and privacy exposure.
+- [Flight Itinerary Tool-Calling Evals](https://github.com/gusgordon/flight-itinerary-tool-calling-evals) - Synthetic travel-assistant tool-calling cases and offline scorer comparing flight search and booking-link requests.
 - [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) - General assistant questions requiring web access, tools, and planning.
 - [MCP-Universe](https://github.com/SalesforceAIResearch/MCP-Universe) - Benchmark and framework for evaluating agents on real Model Context Protocol servers.
 - [MetaTool](https://github.com/HowieHwong/MetaTool) - Tests whether models know when to use a tool and which one to pick.
