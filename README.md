@@ -37,6 +37,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [Agent Retry Rodeo](https://github.com/RishabhPande/agent-retry-rodeo) - Local test range that replays lost acknowledgements and partial failures, then checks an agent's final state.
 - [AgentBench](https://github.com/THUDM/AgentBench) - LLMs acting as agents across operating system, database, web, and game environments.
+- [AICC Bench](https://huggingface.co/datasets/sungguk/aicc-bench) - Tests when voice agents should search and whether callers hear correct answers before speaking again.
 - [AppWorld](https://github.com/StonyBrookNLP/appworld) - Controllable world of apps and simulated people for benchmarking function calling and interactive coding agents.
 - [AstaBench](https://allenai.org/blog/astabench) - Scientific research tasks covering literature review, replication, and data analysis.
 - [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) - Agents repair faulty image, text, and tabular models by editing weights without gradients, scored on hidden tests.
