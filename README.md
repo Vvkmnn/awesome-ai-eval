@@ -206,6 +206,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Applied LLMs](https://applied-llms.org/) - Lessons from a year of building with LLMs, with evaluation as a core practice.
 - [Comparing LLMs on Real-World Retrieval](https://www.sh-reya.com/blog/needle-in-the-real-world/) - How models perform on practical retrieval tasks.
 - [Data Flywheels for LLM Applications](https://www.sh-reya.com/blog/ai-engineering-flywheel/) - Iterative data improvement for LLM systems.
+- [DeepEval vs Ragas vs TruLens](https://aitestingguide.com/deepeval-vs-ragas/) - Comparison of three LLM evaluation frameworks on metrics, CI fit, and cost, with faithfulness code.
 - [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) - Anthropic guide to grader types, consistency metrics, and building an agent eval suite.
 - [Eval Tools Comparison](https://hamel.dev/blog/posts/eval-tools/) - Comparison of Braintrust, LangSmith, and Promptfoo.
 - [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/) - O'Reilly book on error analysis, evaluation pipelines, and LLM judges.
