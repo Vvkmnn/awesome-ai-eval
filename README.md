@@ -277,6 +277,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [evalmut](https://github.com/egnaro9/evalmut) - Mutation testing for eval suites that injects documented real-world defects into outputs and reports grader holes.
 - [EvalScope](https://github.com/modelscope/evalscope) - ModelScope framework for evaluating and benchmarking LLMs, vision-language models, and generative models.
 - [EvalShift](https://github.com/evalshift/evalshift-cli) - Replays captured agent runs on a current and candidate model and reports regressions with statistical significance tests.
+- [evalstop](https://github.com/Aditya13956/evalstop) - Anytime-valid sequential test that compares two prompts, models, or agents and stops the eval once the result is clear.
 - [Evidently](https://github.com/evidentlyai/evidently) - Evaluation and monitoring library for ML and LLM systems.
 - [Expert Eval Harness](https://github.com/sabaazdn73/expert-eval-harness) - Python harness that runs expert-written structural engineering tasks on several models and grades answers against expert keys.
 - [fact-gate](https://github.com/AnonZ7/fact-gate) - Deterministic verification of AI-written text against diffs, measured facts, or prose.
