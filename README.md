@@ -147,6 +147,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Epoch AI Benchmarking Hub](https://epoch.ai/benchmarks) - Epoch AI results for leading models on challenging benchmarks.
 - [HELM Leaderboards](https://crfm.stanford.edu/helm/latest/) - Stanford results across HELM scenarios and metrics.
 - [ImageBench](https://imagebench.ai/) - Text-to-image comparisons with side-by-side results and published methodology.
+- [Knowledge Spaces LLM Leaderboard](https://voxell.ai/leaderboard/spaces/) - Live-run scores for LLMs using Voxell Spaces docs and MCP tools, with per-run SHA-256 receipts.
 - [MathArena](https://matharena.ai/) - Evaluation of LLMs on the latest math competitions, run after each contest.
 - [ModelBenchmark](https://modelbenchmark.io) - Public benchmark scores, prices, and context windows gathered per model.
 - [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) - Hugging Face rankings of open models on IFEval, MMLU-Pro, GPQA, and more.
