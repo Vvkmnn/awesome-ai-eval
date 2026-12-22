@@ -39,6 +39,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [AgentBench](https://github.com/THUDM/AgentBench) - LLMs acting as agents across operating system, database, web, and game environments.
 - [AppWorld](https://github.com/StonyBrookNLP/appworld) - Controllable world of apps and simulated people for benchmarking function calling and interactive coding agents.
 - [AstaBench](https://allenai.org/blog/astabench) - Scientific research tasks covering literature review, replication, and data analysis.
+- [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) - Agents repair faulty image, text, and tabular models by editing weights without gradients, scored on hidden tests.
 - [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) - Measures how accurately models call functions and tools.
 - [BrowseComp](https://openai.com/index/browsecomp/) - Questions that require persistent web browsing to answer.
 - [BrowserGym](https://github.com/ServiceNow/BrowserGym) - Gym environment for web agents with access to WebArena, WorkArena, and other benchmarks.
@@ -47,12 +48,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Context-Bench](https://www.letta.com/blog/context-bench) - Measures how well agents manage context and memory.
 - [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) - PhD-level research tasks for scoring deep research agents on report quality and citations.
 - [DPAI Arena](https://dpaia.dev/) - Benchmark for developer agents across languages and engineering workflows.
+- [EC2-Bench](https://github.com/OpenBMB/EC2-Bench) - Benchmark of edge-cloud collaboration for long-horizon LLM agents measuring task performance, cloud cost, and privacy exposure.
 - [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) - General assistant questions requiring web access, tools, and planning.
 - [MCP-Universe](https://github.com/SalesforceAIResearch/MCP-Universe) - Benchmark and framework for evaluating agents on real Model Context Protocol servers.
 - [MetaTool](https://github.com/HowieHwong/MetaTool) - Tests whether models know when to use a tool and which one to pick.
 - [MLE-bench](https://github.com/openai/mle-bench) - Kaggle competitions measuring agents on machine learning engineering.
 - [OpenAI Frontier Evals](https://github.com/openai/frontier-evals) - PaperBench, SWE-Lancer, and EVMbench: paper replication, freelance coding, and smart contract security tasks.
 - [OSWorld](https://github.com/xlang-ai/OSWorld) - Computer tasks in real desktop environments for multimodal agents.
+- [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) - Measures how well models split context among sub-agents and write orchestration prompts across 110 multi-agent scenarios.
 - [ShopPay Audit Benchmark](https://github.com/Dmatut7/shoppay-audit-benchmark) - Spec-grounded business-logic audit tasks for coding agents.
 - [SuperCLUE-Agent](https://github.com/CLUEbenchmark/SuperCLUE-Agent) - Chinese agent evaluation covering tool use, planning, and memory.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Real GitHub issues that coding agents must resolve.
@@ -61,7 +64,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [tau2-bench](https://github.com/sierra-research/tau2-bench) - Customer-service simulations testing tool use and policy adherence against a simulated user.
 - [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) - Continuously updated benchmark of difficult command-line tasks for agents.
 - [TIB-AK79](https://github.com/andruwka79-cloud/tib-ak79) - Scores what agent actions changed in a mock environment and checks the agent's claims against the result.
+- [Tripwire](https://github.com/Jott2121/tripwire) - Pre-registered tests of whether tool-using agents notice wrong engineering data and act on it, scored without an LLM judge.
 - [WebArena](https://github.com/web-arena-x/webarena) - Self-hosted websites for evaluating autonomous web agents.
+- [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) - Evaluates agents rebuilding full-stack websites from browser exploration.
 
 ### General
 
@@ -70,6 +75,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [ARC-AGI-3](https://arcprize.org/arc-agi/3/) - Interactive reasoning benchmark of novel game environments in which agents must discover the goals.
 - [CommonGen-Eval](https://github.com/allenai/CommonGen-Eval) - GPT-4 judged suite for constrained commonsense text generation.
 - [DyVal](https://arxiv.org/abs/2309.17167) - Dynamically generated reasoning tasks with controllable difficulty.
+- [FailBench](https://github.com/Qin-Z-x/llm-failbench) - Deterministic failure probes with mechanical scoring across 10 LLM failure classes.
 - [GDPval](https://arxiv.org/abs/2510.04374) - Economically valuable tasks built from the work of professionals in 44 occupations.
 - [GPQA](https://github.com/idavidrein/gpqa) - Graduate-level science questions written by experts and designed to resist web search.
 - [Humanity's Last Exam](https://github.com/centerforaisafety/hle) - Expert-written closed-ended questions across academic subjects.
@@ -112,17 +118,20 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) - Meta benchmarks measuring cybersecurity risks and defensive capabilities of language models.
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) - Standardized evaluation of automated red teaming methods and model robustness.
 - [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) - Robustness benchmark with a jailbreak artifact repository and leaderboard.
+- [Quadrat-IPI](https://huggingface.co/datasets/mihailgribov/quadrat-ipi) - Indirect prompt injection benchmark with 16,800 injections and 63,000 clean documents.
 - [SimpleSafetyTests](https://huggingface.co/datasets/Bertievidgen/SimpleSafetyTests) - 100 prompts covering five critical harm areas.
 - [TruthfulQA](https://github.com/sylinrl/TruthfulQA) - Adversarially written questions that tempt models into common falsehoods.
 
 ### Specialized
 
+- [ESGenius](https://github.com/ANGEL-NTU/ESGenius) - ESG and sustainability knowledge benchmark of multiple-choice questions, evaluated zero-shot and with retrieval.
 - [FinanceBench](https://www.patronus.ai/announcements/patronus-ai-launches-financebench-the-industrys-first-benchmark-for-llm-performance-on-financial-questions) - Questions over public company filings.
 - [FinEval](https://github.com/SUFE-AIFLM-Lab/FinEval) - Chinese financial knowledge and reasoning across regulation, accounting, and markets.
 - [FrontierMath](https://epoch.ai/frontiermath) - Epoch AI benchmark of original, exceptionally hard mathematics problems.
 - [HealthBench](https://arxiv.org/abs/2505.08775) - Multi-turn health conversations graded against rubrics written by physicians.
 - [HumanEval](https://github.com/openai/human-eval) - Hand-written programming problems checked by unit tests. Complete and no longer updated.
 - [LAiW](https://github.com/Dai-shen/LAiW) - Chinese legal benchmark covering retrieval, inference, and case application.
+- [LifeSci Diamond](https://github.com/arcainc/lifesci-diamond) - Regulatory affairs deliverables graded against task-specific rubrics by an LLM jury.
 - [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) - Contamination-free code evaluation built from newly published competitive programming problems.
 - [MATH](https://github.com/hendrycks/math) - Competition mathematics problems with step-by-step solutions.
 - [MBPP](https://github.com/google-research/google-research/tree/master/mbpp) - Entry-level Python programming problems with tests.
@@ -130,6 +139,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Leaderboards
 
+- [AgentBurn](https://github.com/Alex13192/agentburn-dataset) - Open, sourced dataset and leaderboard of per-task token and cost figures for AI agents, with per-field provenance.
 - [ARC Prize Leaderboard](https://arcprize.org/leaderboard) - ARC-AGI scores for frontier models and open submissions.
 - [Arena](https://arena.ai/) - Crowdsourced head-to-head model voting, formerly LMArena.
 - [CompassRank](https://rank.opencompass.org.cn/home) - OpenCompass rankings across multi-domain suites.
@@ -191,6 +201,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [AI Evals for Engineers & PMs](https://maven.com/parlance-labs/evals) - Cohort course by Hamel Husain and Shreya Shankar.
 - [AI Failure Mode Taxonomy](https://github.com/prashibadkur11-creator/ai-failure-mode-taxonomy) - Catalog of AI and LLM product failure modes with detection and mitigation for each.
+- [AI Test Verification Lab](https://github.com/chernevnikolay86-wq/ai-test-verification-lab) - Runnable lab where AI-written tests pass against broken code until mutation testing catches the defects.
 - [AlignEval](https://eugeneyan.com/writing/aligneval/) - Eugene Yan on building and aligning LLM judges.
 - [Applied LLMs](https://applied-llms.org/) - Lessons from a year of building with LLMs, with evaluation as a core practice.
 - [Comparing LLMs on Real-World Retrieval](https://www.sh-reya.com/blog/needle-in-the-real-world/) - How models perform on practical retrieval tasks.
@@ -225,6 +236,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ### Papers
 
 - [Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640) - Statistical methods for analyzing and reporting uncertainty in language model evaluations.
+- [Broken on Arrival](https://arxiv.org/abs/2609.05881) - Functional audit of 305 Ollama GGUF tags that finds seven non-functional low-bit builds.
 - [Don't Pass@k](https://arxiv.org/abs/2510.04265) - Bayesian framework that reports LLM evaluation results with uncertainty in place of pass@k.
 - [Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825) - Checklist for avoiding task and reward design flaws in agent benchmarks.
 - [LLM-as-a-Judge Survey](https://arxiv.org/abs/2411.15594) - Survey on building reliable LLM judges and mitigating their biases.
@@ -242,17 +254,20 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Garak](https://github.com/NVIDIA/garak) - NVIDIA vulnerability scanner that probes LLMs for prompt injection, leakage, and jailbreaks.
 - [Petri](https://github.com/meridianlabs-ai/inspect_petri) - Auditing agent that explores model behavior through simulated multi-turn scenarios.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft toolkit for automating attack strategies against generative AI systems.
+- [Redline](https://github.com/kush0o7/Redline-Agent-Safety-Eval) - CLI that runs the same safety tests on two model versions and reports regressions, including code-graded tool injection.
 
 ### Frameworks
 
 - [Agent Stack](https://github.com/MukundaKatta/agent-stack) - Libraries for agent reliability, including snapshot tests for tool-call traces, tool-argument validation, and structured output with retry.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of agent OpenTelemetry traces, A2A AgentCards, and MCP tools, with no LLM judge.
+- [AgentProbe](https://github.com/chhayankjain/AgentProbe) - Fault injection and OpenTelemetry tracing for LangGraph, LangChain, and AutoGen agents, with failure-rate, recovery, and latency metrics.
 - [Agentrial](https://github.com/alepot55/agentrial) - Runs agents repeatedly, computes confidence intervals, and flags regressions in CI.
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - Terminal UI for reviewing coding-agent sessions by cost, failures, latency, and diffs.
 - [AI Eval Forge](https://github.com/MukundaKatta/ai-eval-forge) - Regression harness for LLM and agent outputs using deterministic checks such as regex, token F1, and JSON validity.
 - [AI Prompt Quality](https://github.com/pntkrl/ai-prompt-quality) - Static prompt evaluation with a seven-dimension rubric and JSON scoring schema.
 - [Aleph Alpha Eval Framework](https://github.com/Aleph-Alpha-Research/eval-framework) - Evaluation framework with built-in benchmarks for reasoning, coding, and safety.
 - [align](https://github.com/ggrigo/align) - Human-in-the-loop evals for Claude Code that rate individual claims and archive corrections.
+- [aspera-grader-kit](https://github.com/motifplatforms/aspera-grader-kit) - Grades the Word, PowerPoint, and Excel files agents produce using file inspectors, explainable checks, and a JSON rubric.
 - [autoevals](https://github.com/braintrustdata/autoevals) - Scorers for LLM outputs, from string heuristics to model-graded factuality, in Python and TypeScript.
 - [Bloom](https://github.com/safety-research/bloom) - Agentic framework that generates behavioral evaluations of frontier models from a described behavior.
 - [ChainForge](https://github.com/ianarawjo/ChainForge) - Visual environment for comparing prompts and models and scoring responses.
@@ -260,36 +275,49 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit-test style metrics for hallucination, relevance, toxicity, and bias.
 - [digline](https://github.com/digline/digline) - Regression testing for LLM apps against a versioned baseline of approved scores.
 - [Evalkeeper](https://github.com/seanhudson/evalkeeper) - In-app TypeScript eval harness comparing models on accuracy, cost, and speed against human-confirmed answer keys, with weekly drift checks.
+- [evalmut](https://github.com/egnaro9/evalmut) - Mutation testing for eval suites that injects documented real-world defects into outputs and reports grader holes.
 - [EvalScope](https://github.com/modelscope/evalscope) - ModelScope framework for evaluating and benchmarking LLMs, vision-language models, and generative models.
+- [EvalShift](https://github.com/evalshift/evalshift-cli) - Replays captured agent runs on a current and candidate model and reports regressions with statistical significance tests.
 - [Evidently](https://github.com/evidentlyai/evidently) - Evaluation and monitoring library for ML and LLM systems.
+- [Expert Eval Harness](https://github.com/sabaazdn73/expert-eval-harness) - Python harness that runs expert-written structural engineering tasks on several models and grades answers against expert keys.
 - [fact-gate](https://github.com/AnonZ7/fact-gate) - Deterministic verification of AI-written text against diffs, measured facts, or prose.
+- [Flywheel Verify](https://github.com/HarperZ9/flywheel) - Model-neutral AI evaluation gateway and verification harness producing deterministic offline-verifiable SHA-256 receipts.
 - [Harbor](https://github.com/harbor-framework/harbor) - Framework for evaluating and optimizing agents and models in containers; the official Terminal-Bench 2.0 harness.
 - [HELM](https://github.com/stanford-crfm/helm) - Stanford framework for evaluating foundation models across scenarios and metrics.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AI Security Institute framework for scripted evals with tool calls and model-graded scoring.
 - [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) - Community-maintained collection of evaluations implemented in Inspect AI.
+- [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) - MIT CLI that grades agent conversations with a judge you choose, reporting NOT TESTED instead of guessing, with fix guidance.
 - [lighteval](https://github.com/huggingface/lighteval) - Hugging Face toolkit for evaluating LLMs across many backends and tasks.
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - Harness for running language models on hundreds of academic benchmarks.
 - [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) - Multimodal evaluation toolkit covering text, image, video, and audio tasks.
+- [Measure Before You Train](https://github.com/federicolucca/measure-before-you-train) - Protocol and CLI that compare an agent's decisions against no-input baselines, with grouped bootstrap intervals and judge checks.
 - [MLflow](https://github.com/mlflow/mlflow) - Evaluation API that logs judge scores alongside experiment tracking runs.
+- [mozg-eval](https://github.com/DoctorMozg/mozg-eval-pipelines) - Eval runner for coding-agent skills and harnesses, with task grading and A/B comparisons across Claude Code, Codex, OpenCode and Pi.
 - [Narrative Scorer](https://github.com/cittaverse/narrative-scorer) - Scoring library for Chinese autobiographical narratives in reminiscence therapy.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry of evals for LLMs and LLM systems.
 - [OpenAI simple-evals](https://github.com/openai/simple-evals) - Reference implementations of standard benchmarks such as MMLU, GPQA, and HumanEval.
+- [OpenBench AI](https://github.com/lakshaychhaba0001-sys/openbench-ai) - Statistical comparison of LLMs with paired tests, confidence intervals, repeated runs, blinded preference studies, and dataset audits.
 - [OpenCompass](https://github.com/open-compass/opencompass) - Evaluation platform with LLM judge support across knowledge, reasoning, and coding datasets.
 - [openevals](https://github.com/langchain-ai/openevals) - Evaluators for LLM apps, including LLM judge and structured-output checks.
 - [OpenJudge](https://github.com/agentscope-ai/OpenJudge) - Framework of graders for evaluating agents and chatbots and producing quality rewards.
+- [Ponder](https://github.com/Quinnod345/ponder) - Coverage-gated review ledger that prevents coding agents from quitting early until all units are graded and passes converge.
 - [Prompt Flow](https://github.com/microsoft/promptflow) - Flow builder with built-in evaluation flows and CI integration.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI for testing and red teaming prompts, RAG flows, and agents with regression detection.
 - [semantix-ai](https://github.com/labrat-akhona/semantix-ai) - NLI judges, datasets, and audit trails for checking LLM outputs against regulatory clauses.
 - [skill-optimizer](https://github.com/fastxyz/skill-optimizer) - Docker workbench and agent skill for running deterministic evals against agent skills.
+- [skilldx](https://github.com/AndreySukhanov/skilldx) - Eval harness for agent skills that measures SKILL.md triggering, routing collisions and instruction following with repeated trials and confidence intervals.
 - [TruLens](https://github.com/truera/trulens) - Feedback functions for evaluating and tracing chains and agents.
+- [Verdict](https://github.com/Ustay-coder/verdict) - CLI that runs one rubric on several decision models and shows the cases where their answers differ.
 - [Voice Eval](https://github.com/rand0wn/voice-eval) - Regression harness for voice agents using scripted multi-turn scenarios.
 
 ### Retrieval
 
 - [BEIR](https://github.com/beir-cellar/beir) - Benchmark suite covering dense, sparse, and hybrid retrieval tasks.
+- [CoFaithfulQA](https://huggingface.co/datasets/chengpingan/CoFaithfulQA) - Benchmark evaluating whether LLMs follow retrieved evidence when it conflicts with parametric knowledge.
 - [LlamaIndex Evaluation](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) - Modules for scoring retrievers and comparing query engines.
 - [MTEB](https://github.com/embeddings-benchmark/mteb) - Embedding benchmark measuring retrieval, reranking, and similarity quality.
 - [Open RAG Eval](https://github.com/vectara/open-rag-eval) - Vectara harness with UMBRELA and AutoNuggetizer metrics that need no golden answers.
+- [rag-eval-lab](https://github.com/egnaro9/rag-eval-lab) - RAG reference pipeline with closed-form faithfulness evals that fail CI when a planted hallucination stops being flagged.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Metrics for answer quality, context relevance, and faithfulness in RAG pipelines.
 - [RagCiteCheck](https://github.com/ppon1086/ragcitecheck) - Measures document-level and span-level evidence stability in RAG pipelines across runs.
 - [RAGTruth](https://github.com/ParticleMedia/RAGTruth) - Human-annotated hallucination corpus for RAG answers.
