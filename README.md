@@ -190,6 +190,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Helicone](https://github.com/Helicone/helicone) - AI gateway and observability platform with cost tracking and evaluation integrations.
 - [Langfuse](https://github.com/langfuse/langfuse) - Engineering platform for tracing, evals, datasets, and prompt management.
 - [Latitude](https://github.com/latitude-dev/latitude-llm) - Platform for observing agent traces and tracking recurring failures as issues.
+- [MemTrace](https://github.com/martia-es/memtrace) - OpenTelemetry tracing for AI agents with offline quality and safety evaluations.
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry instrumentation for LLM apps with quality metrics and guardrail hooks.
 - [Opik](https://github.com/comet-ml/opik) - Evaluation and observability platform with datasets, scoring jobs, and trace inspection.
 - [Rhesis](https://github.com/rhesis-ai/rhesis) - Collaborative testing platform with test generation and multi-turn conversation simulation.
