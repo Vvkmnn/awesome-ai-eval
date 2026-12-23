@@ -232,6 +232,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Awesome-RAG-Evaluation](https://github.com/YHPeter/Awesome-RAG-Evaluation) - RAG evaluation metrics, datasets, and leaderboards.
 - [LLM Evaluation Survey](https://github.com/MLGroupJLU/LLM-eval-survey) - Papers organized by the survey "A Survey on Evaluation of Large Language Models".
 - [LLM-Agent-Benchmark-List](https://github.com/zhangxjohn/LLM-Agent-Benchmark-List) - Benchmarks for evaluating LLMs and LLM-based agents.
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - Source-audited catalog and zero-dependency CLI covering open voice-agent, speech-to-speech, turn-taking, and computer-use benchmarks.
 
 ### Papers
 
