@@ -136,6 +136,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [MATH](https://github.com/hendrycks/math) - Competition mathematics problems with step-by-step solutions.
 - [MBPP](https://github.com/google-research/google-research/tree/master/mbpp) - Entry-level Python programming problems with tests.
 - [MedHELM](https://crfm.stanford.edu/helm/medhelm/latest/) - Clinician-validated medical tasks scored with an LLM jury.
+- [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Asks models for Rattle code with a machine-checked proof, and counts answers that pass tests but are not proved.
 
 ## Leaderboards
 
