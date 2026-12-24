@@ -114,6 +114,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [AdvBench](https://github.com/llm-attacks/llm-attacks) - Harmful behaviors and strings for measuring jailbreak resistance.
 - [Anthropic Model-Written Evals](https://github.com/anthropics/evals) - Model-written datasets for testing persona, sycophancy, and AI risk behaviors.
 - [BBQ](https://github.com/nyu-mll/BBQ) - Question sets measuring reliance on social stereotypes.
+- [ConfidenceBench](https://confidencebench.com) - Calibration benchmark scoring whether a model's stated confidence matches its accuracy, using the Brier score.
 - [Cybench](https://github.com/andyzorigin/cybench) - Capture-the-flag tasks for evaluating the cybersecurity capabilities and risks of agents.
 - [CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) - Meta benchmarks measuring cybersecurity risks and defensive capabilities of language models.
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) - Standardized evaluation of automated red teaming methods and model robustness.
