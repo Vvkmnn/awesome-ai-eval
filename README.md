@@ -199,6 +199,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Guides
 
+- [A function-call test needs three denominators](https://github.com/AIGovDev/aigov-technical-notes/blob/f1ac2911c23ea0eb96faef5a99d9e42084e533e2/bfcl-dispatch-vs-case.md) - Recomputes scenario, dispatch and observed-effect denominators from a scripted BFCL dispatcher fixture, not a leaderboard evaluation.
 - [AI Evals for Engineers & PMs](https://maven.com/parlance-labs/evals) - Cohort course by Hamel Husain and Shreya Shankar.
 - [AI Failure Mode Taxonomy](https://github.com/prashibadkur11-creator/ai-failure-mode-taxonomy) - Catalog of AI and LLM product failure modes with detection and mitigation for each.
 - [AI Test Verification Lab](https://github.com/chernevnikolay86-wq/ai-test-verification-lab) - Runnable lab where AI-written tests pass against broken code until mutation testing catches the defects.
