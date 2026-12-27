@@ -293,6 +293,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [MLflow](https://github.com/mlflow/mlflow) - Evaluation API that logs judge scores alongside experiment tracking runs.
 - [mozg-eval](https://github.com/DoctorMozg/mozg-eval-pipelines) - Eval runner for coding-agent skills and harnesses, with task grading and A/B comparisons across Claude Code, Codex, OpenCode and Pi.
 - [Narrative Scorer](https://github.com/cittaverse/narrative-scorer) - Scoring library for Chinese autobiographical narratives in reminiscence therapy.
+- [NinFenz Evidence Gate](https://github.com/Monyeah777/NinFenz) - Deterministic pre-publication checks for AI-generated documentation using versioned contracts and reproducible PASS/FAIL evidence.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry of evals for LLMs and LLM systems.
 - [OpenAI simple-evals](https://github.com/openai/simple-evals) - Reference implementations of standard benchmarks such as MMLU, GPQA, and HumanEval.
 - [OpenBench AI](https://github.com/lakshaychhaba0001-sys/openbench-ai) - Statistical comparison of LLMs with paired tests, confidence intervals, repeated runs, blinded preference studies, and dataset audits.
