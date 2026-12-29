@@ -116,6 +116,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [BBQ](https://github.com/nyu-mll/BBQ) - Question sets measuring reliance on social stereotypes.
 - [Cybench](https://github.com/andyzorigin/cybench) - Capture-the-flag tasks for evaluating the cybersecurity capabilities and risks of agents.
 - [CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) - Meta benchmarks measuring cybersecurity risks and defensive capabilities of language models.
+- [GuardTax](https://github.com/AbdelStark/guardtax) - Paired math and cryptography benchmark with code-checked answers measuring how guardrails and context framing change LLM pass rates.
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) - Standardized evaluation of automated red teaming methods and model robustness.
 - [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) - Robustness benchmark with a jailbreak artifact repository and leaderboard.
 - [Quadrat-IPI](https://huggingface.co/datasets/mihailgribov/quadrat-ipi) - Indirect prompt injection benchmark with 16,800 injections and 63,000 clean documents.
