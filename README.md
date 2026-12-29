@@ -81,6 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Humanity's Last Exam](https://github.com/centerforaisafety/hle) - Expert-written closed-ended questions across academic subjects.
 - [IFEval](https://github.com/google-research/google-research/tree/master/instruction_following_eval) - Prompts with verifiable constraints for checking instruction compliance.
 - [JudgeBench](https://arxiv.org/abs/2410.12784) - Benchmark for LLM judges on hard response pairs across knowledge, reasoning, math, and coding.
+- [JudgeSense](https://github.com/rohithreddybc/judgeSense) - Benchmark of whether LLM judges change their verdict when the same prompt is reworded.
 - [LiveBench](https://github.com/LiveBench/LiveBench) - Contamination-limited benchmark with regularly refreshed questions and objective scoring.
 - [LLM-Uncertainty-Bench](https://github.com/smartyfh/LLM-Uncertainty-Bench) - Uncertainty-aware scoring across QA, reading comprehension, inference, dialog, and summarization.
 - [LLMBar](https://github.com/princeton-nlp/LLMBar) - Meta-evaluation of whether LLM judges can spot instruction-following failures.
