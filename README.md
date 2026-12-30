@@ -302,6 +302,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Ponder](https://github.com/Quinnod345/ponder) - Coverage-gated review ledger that prevents coding agents from quitting early until all units are graded and passes converge.
 - [Prompt Flow](https://github.com/microsoft/promptflow) - Flow builder with built-in evaluation flows and CI integration.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI for testing and red teaming prompts, RAG flows, and agents with regression detection.
+- [Rook](https://github.com/LambdaTest/rook) - CLI that generates tests from an agent's code, runs them live, and grades recorded tool calls and state changes.
 - [semantix-ai](https://github.com/labrat-akhona/semantix-ai) - NLI judges, datasets, and audit trails for checking LLM outputs against regulatory clauses.
 - [skill-optimizer](https://github.com/fastxyz/skill-optimizer) - Docker workbench and agent skill for running deterministic evals against agent skills.
 - [skilldx](https://github.com/AndreySukhanov/skilldx) - Eval harness for agent skills that measures SKILL.md triggering, routing collisions and instruction following with repeated trials and confidence intervals.
