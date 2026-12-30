@@ -189,6 +189,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Giskard](https://github.com/giskard-ai/giskard-oss) - Testing library that scans LLM apps for vulnerabilities and quality issues.
 - [Helicone](https://github.com/Helicone/helicone) - AI gateway and observability platform with cost tracking and evaluation integrations.
 - [Langfuse](https://github.com/langfuse/langfuse) - Engineering platform for tracing, evals, datasets, and prompt management.
+- [LangWatch](https://github.com/langwatch/langwatch) - Evaluation and tracing platform with datasets, LLM judges, and simulated-user tests for agents.
 - [Latitude](https://github.com/latitude-dev/latitude-llm) - Platform for observing agent traces and tracking recurring failures as issues.
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry instrumentation for LLM apps with quality metrics and guardrail hooks.
 - [Opik](https://github.com/comet-ml/opik) - Evaluation and observability platform with datasets, scoring jobs, and trace inspection.
