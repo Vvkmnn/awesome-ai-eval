@@ -211,6 +211,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/) - O'Reilly book on error analysis, evaluation pipelines, and LLM judges.
 - [EvalScope RAG](https://evalscope.readthedocs.io/en/latest/blog/RAG/RAG_Evaluation.html) - Tutorial on evaluating RAG applications with Ragas, from the EvalScope documentation.
 - [Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/) - Error analysis, data viewers, and systematic improvement from 30+ implementations.
+- [How to test AI agents before launch](https://szymonpaluch.com/blog/posts/ai-agent-acceptance-testing) - Compare agent replies with booking changes at a fictional bike rental.
 - [KDD 2025 Tutorial: Evaluation & Benchmarking of LLM Agents](https://sap-samples.github.io/llm-agents-eval-tutorial/) - Academic tutorial on agent evaluation methodology.
 - [LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/) - Answers to common evaluation questions from practitioners.
 - [LLM Evaluators Survey](https://eugeneyan.com/writing/llm-evaluators/) - Survey of LLM judge use cases and implementation patterns.
