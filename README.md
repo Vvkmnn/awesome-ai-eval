@@ -273,6 +273,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [ChainForge](https://github.com/ianarawjo/ChainForge) - Visual environment for comparing prompts and models and scoring responses.
 - [ColossalEval](https://github.com/hpcaitech/ColossalAI/tree/main/applications/ColossalEval) - Pipeline combining classic metrics with GPT-assisted scoring across public datasets.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit-test style metrics for hallucination, relevance, toxicity, and bias.
+- [DiffLoop](https://github.com/dannyz30w/diffloop) - Browser-local Chrome extension and evaluation workbench that captures manual edits to AI replies, masks PII on-device, compiles conflict-checked prompt rules, and runs deterministic or LLM-graded regression checks.
 - [digline](https://github.com/digline/digline) - Regression testing for LLM apps against a versioned baseline of approved scores.
 - [evalmut](https://github.com/egnaro9/evalmut) - Mutation testing for eval suites that injects documented real-world defects into outputs and reports grader holes.
 - [EvalScope](https://github.com/modelscope/evalscope) - ModelScope framework for evaluating and benchmarking LLMs, vision-language models, and generative models.
