@@ -258,6 +258,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Frameworks
 
+- [A-RSI Deliverables](https://github.com/johboby/a-rsi-deliverables) - Audit-style research delivery framework for AI reliability claims: evidence cards, traceable reports, and acceptance gates.
 - [Agent Stack](https://github.com/MukundaKatta/agent-stack) - Libraries for agent reliability, including snapshot tests for tool-call traces, tool-argument validation, and structured output with retry.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of agent OpenTelemetry traces, A2A AgentCards, and MCP tools, with no LLM judge.
 - [AgentProbe](https://github.com/chhayankjain/AgentProbe) - Fault injection and OpenTelemetry tracing for LangGraph, LangChain, and AutoGen agents, with failure-rate, recovery, and latency metrics.
