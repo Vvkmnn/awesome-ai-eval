@@ -120,6 +120,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) - Robustness benchmark with a jailbreak artifact repository and leaderboard.
 - [Quadrat-IPI](https://huggingface.co/datasets/mihailgribov/quadrat-ipi) - Indirect prompt injection benchmark with 16,800 injections and 63,000 clean documents.
 - [SimpleSafetyTests](https://huggingface.co/datasets/Bertievidgen/SimpleSafetyTests) - 100 prompts covering five critical harm areas.
+- [Triage Index](https://triageindex.org) - Public records of what AI systems say they value on moral dilemmas in English and Chinese.
 - [TruthfulQA](https://github.com/sylinrl/TruthfulQA) - Adversarially written questions that tempt models into common falsehoods.
 
 ### Specialized
