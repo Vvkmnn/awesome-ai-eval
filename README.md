@@ -219,6 +219,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Microsoft Foundry Safety Evaluations Transparency Note](https://learn.microsoft.com/en-us/azure/foundry/concepts/safety-evaluations-transparency-note) - Microsoft documentation of how the safety evaluators work and where they fall short.
 - [Open Source LLM Tools Comparison](https://posthog.com/blog/best-open-source-llm-observability-tools) - PostHog comparison of open-source observability and evaluation tools.
 - [OpenAI Cookbook Evals](https://github.com/openai/openai-cookbook/tree/main/examples/evals) - Notebooks showing how to build custom evals.
+- [Private LLM Acceptance Test](https://pavlab.dev/blog/private-llm-implementation/) - Filled-in test sheet with 12 question types for RAG assistants, covering permissions, missing answers, and hidden instructions.
 - [Why AI Evals Are the Hottest New Skill](https://www.lennysnewsletter.com/p/why-ai-evals-are-the-hottest-new-skill) - Interview covering error analysis, axial coding, and eval prompts.
 - [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) - Why every AI product needs systematic evaluation.
 - [ZenML Evaluation Playbook](https://www.zenml.io/blog/the-evaluation-playbook-making-llms-production-ready) - Guide to adding evaluation gates to pipelines and deployments.
